@@ -1,1 +1,2 @@
-Welcome to the azcode wiki!
+Dashboard: [aka.ms/azcodebi](https://aka.ms/azcodebi)
+
