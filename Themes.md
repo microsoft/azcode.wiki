@@ -1,5 +1,5 @@
 ## User growth
 ## Usability
-## Advance usage
+## Advanced usage
 ## Delight
 ## Engagement
