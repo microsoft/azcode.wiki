@@ -1,4 +1,7 @@
-Dashboard (internal only): [aka.ms/azcodebi](https://aka.ms/azcodebi)
+This repository acts as the official roadmap and release schedule for the Azure Tools for VS Code team.
 
-[Roadmap](https://github.com/microsoft/azcode/projects/1)
+## Resources
+* [Dashboard (internal only)](https://aka.ms/azcodebi)
+* [Roadmap](https://github.com/microsoft/azcode/projects/1)
+* [Upcoming releases](https://github.com/microsoft/azcode/wiki/Upcoming-Releases)
 
