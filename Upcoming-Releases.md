@@ -1,6 +1,6 @@
 Extension   | Date | Milestone |
  ---------- | ---- | --------- |
-App Service | June 10 2019 | [0.15.0](https://github.com/microsoft/vscode-azureappservice/milestone/24) |
+App Service | July 2019 | [0.16.0](https://github.com/microsoft/vscode-azureappservice/milestone/25) |
 Functions   | TBD  | [0.18.0](https://github.com/microsoft/vscode-azurefunctions/milestone/28) |
 Docker      | June 2019 | [0.7.0](https://github.com/microsoft/vscode-docker/milestone/6) |
 Cosmos DB   | June 2019 | [0.11.0](https://github.com/microsoft/vscode-cosmosdb/milestone/18) |
