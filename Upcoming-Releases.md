@@ -1,3 +1,5 @@
+### Core
+
 Extension   | Date | Milestone |
  ---------- | ---- | --------- |
 App Service | July 2019 | [0.16.0](https://github.com/microsoft/vscode-azureappservice/milestone/25) |
@@ -7,3 +9,9 @@ Cosmos DB   | TBD | [0.11.0](https://github.com/microsoft/vscode-cosmosdb/milest
 Storage     | July 2019 | [0.7.0](https://github.com/microsoft/vscode-azurestorage/milestone/11) |
 ARM         | TBD  | [0.7.0](https://github.com/microsoft/vscode-azurearmtools/milestone/7) |
 Event Grid  | TBD  | |
+
+### Partners
+
+Extension   | Date | Milestone |
+ ---------- | ---- | --------- |
+ | | |
