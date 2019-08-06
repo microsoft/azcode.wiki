@@ -4,7 +4,7 @@ Extension   | Date | Milestone |
  ---------- | ---- | --------- |
 App Service | August 2019 | [0.16.0](https://github.com/microsoft/vscode-azureappservice/milestone/25) |
 Functions   | August 2019 | [0.18.0](https://github.com/microsoft/vscode-azurefunctions/milestone/28) |
-Docker      | TBD | [0.8.0](https://github.com/microsoft/vscode-docker/milestone/15) |
+Docker      | August 2019 | [0.8.0](https://github.com/microsoft/vscode-docker/milestone/15) |
 Cosmos DB   | TBD | [0.11.0](https://github.com/microsoft/vscode-cosmosdb/milestone/18) |
 Storage     | August 2019 | [0.8.0](https://github.com/microsoft/vscode-azurestorage/milestone/11) |
 ARM         | TBD  | [0.7.0](https://github.com/microsoft/vscode-azurearmtools/milestone/7) |
