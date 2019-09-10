@@ -7,7 +7,7 @@ Functions   | TBD | [0.19.0](https://github.com/microsoft/vscode-azurefunctions/
 Docker      | September 12, 2019 | [0.8.0](https://github.com/microsoft/vscode-docker/milestone/15) |
 Cosmos DB   | TBD | [0.12.0](https://github.com/microsoft/vscode-cosmosdb/milestone/18) |
 Storage     | October 9, 2019 | [0.7.0](https://github.com/microsoft/vscode-azurestorage/milestone/14) |
-ARM         | September 9, 2019 | [0.7.0](https://github.com/microsoft/vscode-azurearmtools/milestone/7) |
+ARM         | September 16, 2019 | [0.7.0](https://github.com/microsoft/vscode-azurearmtools/milestone/7) |
 Event Grid  | TBD  | |
 
 ### Partners
