@@ -15,3 +15,4 @@ Event Grid  | TBD  | |
 Extension   | Date | Milestone |
  ---------- | ---- | --------- |
 Docker      | TBD | [0.10.0](https://github.com/microsoft/vscode-docker/milestone/16) |
+Dapr        | TBD |  |
