@@ -10,6 +10,7 @@ There are multiple Azure extensions distributed across different repositories. T
 * [Azure Functions](https://github.com/Microsoft/vscode-azurefunctions)
 * [Azure Resource Manager](https://github.com/Microsoft/vscode-azurearmtools)
 * [Azure Storage](https://github.com/Microsoft/vscode-azurestorage)
+* [Azure Container Apps](https://github.com/Microsoft/vscode-azurecontainerapps)
 * [Docker](https://github.com/microsoft/vscode-docker)
 
 # Look For an Existing Issue
